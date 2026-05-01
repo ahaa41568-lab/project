@@ -1,0 +1,10 @@
+public class Midfielder extends Player {
+    public Midfielder(String name, int age, int number) {
+        super(name, age, number);
+    }
+
+    @Override
+    public void showRole() {
+        System.out.println("Role: Midfielder - Controlling the game.");
+    }
+}
